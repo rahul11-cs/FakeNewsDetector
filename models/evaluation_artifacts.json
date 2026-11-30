@@ -1,0 +1,39 @@
+{
+  "dataset_total_unique": 38822,
+  "train_size": 31057,
+  "test_size": 7765,
+  "fake_count": 17899,
+  "real_count": 20923,
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        4125,
+        60
+      ],
+      [
+        104,
+        3476
+      ]
+    ],
+    "Multinomial Naive Bayes": [
+      [
+        3946,
+        239
+      ],
+      [
+        241,
+        3339
+      ]
+    ],
+    "Passive Aggressive Classifier": [
+      [
+        4134,
+        51
+      ],
+      [
+        60,
+        3520
+      ]
+    ]
+  }
+}

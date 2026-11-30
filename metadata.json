@@ -1,0 +1,6 @@
+{
+  "name": "fake-news-detector",
+  "description": "Fake News Detector built with Python, scikit-learn, NLTK, SQLAlchemy, PostgreSQL, Streamlit, and Plotly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
